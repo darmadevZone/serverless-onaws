@@ -1,0 +1,20 @@
+{
+  "name": "awssdk-ts",
+  "version": "1.0.0",
+  "description": "aws-sdk with typecript",
+  "scripts": {
+    "start": "node dist/main.js",
+    "build": "tsc",
+    "build:watch": "tsc --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@aws-sdk/client-dynamodb": "^3.918.0",
+    "@aws-sdk/client-s3": "^3.918.0",
+    "@types/node": "^24.9.1",
+    "typescript": "^5.9.3"
+  }
+}
