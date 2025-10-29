@@ -7,7 +7,6 @@
   - [AWS Lambdaに環境変数を読み込む](#aws-lambdaに環境変数を読み込む)
     - [補足情報](#補足情報)
   - [AWS Lambda 制限とコールドスタート、ウォームスタート](#aws-lambda-制限とコールドスタートウォームスタート)
-- [Amazon DynammoDB と AWS Lambda の連携について](#amazon-dynammodb-と-aws-lambda-の連携について)
 
 **無料枠について**
 
@@ -92,5 +91,3 @@ export const handler = async (event, context) => {
 - ウォームスタートになる条件
   - Lambda関数が頻繁に呼び出される場合、既存の実行環境が再利用されるため、コールドスタートの遅延が発生しない
 
-
-# Amazon DynammoDB と AWS Lambda の連携について
